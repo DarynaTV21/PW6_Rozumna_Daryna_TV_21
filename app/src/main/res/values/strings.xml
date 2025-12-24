@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="hint_ph">Номінальна потужність ЕП (Шліфувальний верстат), (Рн, кВт) :</string>
+    <string name="hint_kvEP6">Коефіцієнт використання (Полірувальний верстат), (КВ) :</string>
+    <string name="hint_tgFEP4">Коефіцієнт реактивної потужності (Циркулярна пила (13)), (tgφ) :</string>
+    <string name="btn_res">Розрахувати</string>
+    <string name="text_res">Результат:</string>
+    <string name="text_back">Назад</string>
+    <string name="text_first">Оберіть калькулятор:</string>
+    <string name="text_calc1">Калькулятор для розрахунку електричних навантажень об’єктів з використанням методу впорядкованих діаграм</string>
+</resources>
